@@ -1,0 +1,42 @@
+{
+  "base_version": "0.2.0",
+  "version": "0.2.1",
+  "base_version_doi": "10.5281/zenodo.24405299",
+  "base_archive_sha256": "8dce6de42890483f99e60fb7c1c2b3a4c17defc3f41c8761a759af3cb817485a",
+  "concept_doi": "10.5281/zenodo.24405137",
+  "editor": "Chu, Chen-Yu",
+  "scope": "Targeted, non-blind AI comparison of the listed glyphs with the same witness. No human or expert verification.",
+  "position_convention": "Unicode codepoints in the complete marked JSON unit, including punctuation. Zero-based, end excluded. Boxes are approximate [left, top, right, bottom] on the cited image at its recorded size.",
+  "entries": [
+    {
+      "id": "C001",
+      "frame": 8,
+      "unit": "f08-r-c01",
+      "start": 13,
+      "end": 14,
+      "before": "為",
+      "after": "爲",
+      "decision": "採用",
+      "reason": "「靈魂」後的字上端有向左下方伸出的斜筆，中、右另有點筆，下方連折接四點。依爪形字頭錄「爲」。",
+      "source_image_sha256": "281ca9cf4c2cadc00f9ee0bdddc8888407a2da4e6f7799f2f49e5e99a633b5fb",
+      "source_image": "https://iiif.bodleian.ox.ac.uk/iiif/image/9d69e789-4ccb-4e4b-ab08-99b3557f2aeb/full/2000,/0/default.jpg",
+      "image_size": [
+        2000,
+        2218
+      ],
+      "bbox_xyxy": [
+        1710,
+        1352,
+        1814,
+        1499
+      ],
+      "bbox_scope": "approximate glyph vicinity",
+      "column_bbox_xyxy": [
+        1705,
+        466,
+        1815,
+        1674
+      ]
+    }
+  ]
+}
